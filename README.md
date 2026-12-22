@@ -143,11 +143,3 @@ The bot handles:
 - PostgreSQL storage
 
 **Tech:** Python, aiogram, PostgreSQL, Google Sheets API
-
----
-
-## 📫 Contacts
-
-- Telegram: [@main4562](https://t.me/main4562)
-- GitHub: [github.com/AndHunter](https://github.com/AndHunter)
-- Kaggle: [andrewsokolovsky](https://www.kaggle.com/andrewsokolovsky)
